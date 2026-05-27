@@ -1,6 +1,8 @@
 # MyCPU - RISC-V Single-Cycle & Pipelined CPU
 
 > 武汉大学 国家网络安全学院 《计算机设计实践》课程项目（2026 春）
+>
+> 这是计组实验的所有源码和实验报告，可供大家参考
 
 基于 Verilog HDL 实现的 **RISC-V 32I** 处理器，包含**单周期 CPU** 和**五级流水线 CPU** 两套完整设计，均支持 **30 条指令**，并可在 Nexys 4 DDR FPGA 开发板上完成学号排序等 SoC 演示。
 
