@@ -1,0 +1,15 @@
+# ModelSim work directories
+**/work/
+**/project/work/
+**/_temp/
+
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/

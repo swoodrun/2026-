@@ -1,0 +1,81 @@
+C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/ctrl_encode_def.v {1 {vlog -work work -stats=none C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/ctrl_encode_def.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+} {} {}} C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/EXT.v {1 {vlog -work work -stats=none C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/EXT.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module EXT
+
+Top level modules:
+	EXT
+
+} {} {}} C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/dm.v {1 {vlog -work work -stats=none C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/dm.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module dm
+
+Top level modules:
+	dm
+
+} {} {}} C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/NPC.v {1 {vlog -work work -stats=none C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/NPC.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module NPC
+
+Top level modules:
+	NPC
+
+} {} {}} C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/alu.v {1 {vlog -work work -stats=none C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/alu.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module alu
+
+Top level modules:
+	alu
+
+} {} {}} C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/PC.v {1 {vlog -work work -stats=none C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/PC.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module PC
+
+Top level modules:
+	PC
+
+} {} {}} C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/PLCPU.v {1 {vlog -work work -stats=none C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/PLCPU.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module PLCPU
+
+Top level modules:
+	PLCPU
+
+} {} {}} C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/RF.v {1 {vlog -work work -stats=none C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/RF.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module RF
+
+Top level modules:
+	RF
+
+} {} {}} C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/pl_reg.v {1 {vlog -work work -stats=none C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/pl_reg.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module pl_reg
+
+Top level modules:
+	pl_reg
+
+} {} {}} C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/plcomp.v {1 {vlog -work work -stats=none C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/plcomp.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module plcomp
+
+Top level modules:
+	plcomp
+
+} {} {}} C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/ctrl.v {1 {vlog -work work -stats=none C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/ctrl.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module ctrl
+
+Top level modules:
+	ctrl
+
+} {} {}} C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/im.v {1 {vlog -work work -stats=none C:/Users/25293/Desktop/computerset/MyCPU/cpu-simulate/plcpu_sim/source/im.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module im
+
+Top level modules:
+	im
+
+} {} {}}
